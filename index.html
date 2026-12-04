@@ -18,7 +18,7 @@
       <span class="brand-mark">BT</span>
       <span class="brand-copy"><strong>BELLA TAVOLA</strong><small>TRATTORIA ITALIANA</small></span>
     </a>
-    <button class="mobile-menu-button" id="mobileMenuButton" aria-label="Відкрити меню" data-i18n-aria="mobileMenuLabel" aria-expanded="false">☰</button>
+    <button class="mobile-menu-button" id="mobileMenuButton" aria-label="Відкрити меню" aria-expanded="false">☰</button>
     <nav class="main-nav" id="mainNav">
       <a href="#menu" data-i18n="navMenu">Меню</a>
       <a href="#story" data-i18n="navStory">Наша історія</a>
@@ -148,11 +148,11 @@
       <p class="eyebrow">GRAZIE!</p><h2 id="checkoutTitle" data-i18n="checkoutTitle">Оформлення замовлення</h2>
       <p class="modal-intro" data-i18n="checkoutIntro">Залиште контакти — це демонстраційне оформлення, замовлення не буде надіслано.</p>
       <form id="checkoutForm">
-        <label><span data-i18n="nameLabel">Ваше ім'я</span><input name="name" required autocomplete="name" placeholder="Ім'я" data-i18n-placeholder="namePlaceholder"></label>
+        <label><span data-i18n="nameLabel">Ваше ім'я</span><input name="name" required autocomplete="name" placeholder="Ім'я"></label>
         <label><span data-i18n="telLabel">Номер телефону</span><input name="phone" type="tel" required autocomplete="tel" placeholder="+38 (0__) ___-__-__"></label>
         <fieldset><legend data-i18n="deliveryLabel">Спосіб отримання</legend><label class="radio-label"><input type="radio" name="delivery" value="delivery" checked><span data-i18n="delivery">Доставка</span></label><label class="radio-label"><input type="radio" name="delivery" value="pickup"><span data-i18n="pickup">Самовивіз</span></label></fieldset>
-        <label id="addressField"><span data-i18n="addressInputLabel">Адреса доставки</span><input name="address" autocomplete="street-address" placeholder="Вулиця, будинок, квартира" data-i18n-placeholder="addressPlaceholder"></label>
-        <label><span data-i18n="commentLabel">Коментар до замовлення (необов'язково)</span><textarea name="comment" rows="2" placeholder="Побажання до замовлення..." data-i18n-placeholder="commentPlaceholder"></textarea></label>
+        <label id="addressField"><span data-i18n="addressInputLabel">Адреса доставки</span><input name="address" autocomplete="street-address" placeholder="Вулиця, будинок, квартира"></label>
+        <label><span data-i18n="commentLabel">Коментар до замовлення (необов'язково)</span><textarea name="comment" rows="2" placeholder="Побажання до замовлення..."></textarea></label>
         <div class="form-total"><span data-i18n="orderTotal">Сума замовлення</span><strong id="modalTotal">0 ₴</strong></div>
         <button class="button button-primary full-button" type="submit" data-i18n="confirmOrder">Підтвердити замовлення</button>
       </form>
