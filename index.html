@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f4ead8">
+  <meta name="description" content="BELLA TAVOLA — затишна італійська тратторія в Києві. Піца, паста, антипасті та десерти.">
+  <title>BELLA TAVOLA — Смак Італії у кожній страві</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement"><span data-i18n="announcement">Смак Італії — тепер у самому серці Києва</span><span class="announcement-dot">✦</span><span>Київ · Поділ</span></div>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="BELLA TAVOLA — на головну">
+      <span class="brand-mark">BT</span>
+      <span class="brand-copy"><strong>BELLA TAVOLA</strong><small>TRATTORIA ITALIANA</small></span>
+    </a>
+    <button class="mobile-menu-button" id="mobileMenuButton" aria-label="Відкрити меню" data-i18n-aria="mobileMenuLabel" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#menu" data-i18n="navMenu">Меню</a>
+      <a href="#story" data-i18n="navStory">Наша історія</a>
+      <a href="#reviews" data-i18n="navReviews">Відгуки</a>
+      <a href="#contacts" data-i18n="navContacts">Контакти</a>
+    </nav>
+    <div class="header-actions">
+      <button class="language-switch" id="languageSwitch" aria-label="Switch language">EN</button>
+      <button class="cart-button" id="openCart"><span class="cart-icon">♧</span><span data-i18n="cart">Кошик</span><b id="cartCount">0</b></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-image" role="img" aria-label="Італійська піца на дерев'яному столі"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow light-eyebrow"><span>✦</span> <span data-i18n="heroEyebrow">АВТЕНТИЧНА ІТАЛІЙСЬКА КУХНЯ</span> <span>✦</span></p>
+        <h1 data-i18n="heroTitle">Там, де<br><em>смакує Італія.</em></h1>
+        <p class="hero-description" data-i18n="heroText">Домашня паста, піца з печі та довгі вечері у теплій атмосфері справжньої тратторії.</p>
+        <div class="hero-buttons">
+          <a class="button button-primary" href="#menu" data-i18n="heroButton">Переглянути меню <span>↗</span></a>
+          <a class="text-link light-link" href="#story" data-i18n="heroMore">Наша історія</a>
+        </div>
+      </div>
+      <div class="hero-note"><span class="note-line"></span><span data-i18n="heroNote">Приготовано з любов'ю, подано від душі</span></div>
+      <div class="hero-stamp"><span>BUON</span><strong>APPETITO</strong><small>DAL 2026 · KYIV</small></div>
+    </section>
+
+    <section class="intro section-wrap reveal">
+      <div class="intro-kicker"><span class="olive-star">✳</span><span data-i18n="introKicker">BENVENUTI A BELLA TAVOLA</span></div>
+      <h2 data-i18n="introTitle">Не просто вечеря.<br><em>Маленька подорож до Італії.</em></h2>
+      <p data-i18n="introText">Ми віримо, що найкращі моменти народжуються за спільним столом. Обираємо прості сезонні продукти, бережемо традиційні рецепти й додаємо щедру дрібку італійського настрою.</p>
+      <div class="intro-rule"><span>✦</span></div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-wrap">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow"><span>✦</span> <span data-i18n="menuEyebrow">DAL NOSTRO MENU</span></p><h2 data-i18n="menuTitle">Смак, що збирає <em>за столом</em></h2></div>
+          <p data-i18n="menuSubtitle">Класика італійської кухні — від легкої закуски до солодкого фіналу.</p>
+        </div>
+        <div class="menu-toolbar">
+          <div class="category-list" id="categoryList" aria-label="Категорії меню"></div>
+          <label class="search-box"><span>⌕</span><input id="menuSearch" type="search" placeholder="Знайти страву..." data-i18n-placeholder="searchPlaceholder"></label>
+        </div>
+        <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
+        <p class="menu-footnote" data-i18n="menuFootnote">* Фото має ілюстративний характер. Ціни вказані у гривнях (₴).</p>
+      </div>
+    </section>
+
+    <section class="story-section" id="story">
+      <div class="story-photo reveal"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=85" alt="Затишний інтер'єр італійського ресторану" loading="lazy"><span class="photo-caption">LA DOLCE VITA · KYIV</span></div>
+      <div class="story-copy reveal">
+        <p class="eyebrow"><span>✦</span> <span data-i18n="storyEyebrow">LA NOSTRA STORIA</span></p>
+        <h2 data-i18n="storyTitle">Італійська душа.<br><em>Київська адреса.</em></h2>
+        <p data-i18n="storyText1">BELLA TAVOLA — це наша уява про маленьку сімейну тратторію, де ніхто не поспішає, а кожна страва має свою історію. Тут пахне свіжим базиліком, щойно спеченим тістом і доброю кавою.</p>
+        <p data-i18n="storyText2">Ми надихаємося кухнею різних регіонів Італії та готуємо так, ніби запросили вас до власного дому.</p>
+        <a class="text-link dark-link" href="#contacts" data-i18n="storyLink">Завітати до нас <span>↗</span></a>
+        <div class="signature">Con amore, <span>BELLA TAVOLA</span></div>
+      </div>
+    </section>
+
+    <section class="values-strip">
+      <div class="value-item"><span class="value-icon">♧</span><strong data-i18n="value1Title">Свіжі продукти</strong><small data-i18n="value1Text">Сезонність і простота</small></div>
+      <div class="value-item"><span class="value-icon">♨</span><strong data-i18n="value2Title">З печі з любов'ю</strong><small data-i18n="value2Text">Готуємо щойно для вас</small></div>
+      <div class="value-item"><span class="value-icon">♡</span><strong data-i18n="value3Title">Тепла гостинність</strong><small data-i18n="value3Text">Як у великій родині</small></div>
+      <div class="value-item"><span class="value-icon">✧</span><strong data-i18n="value4Title">Смак Італії</strong><small data-i18n="value4Text">Традиції в кожній деталі</small></div>
+    </section>
+
+    <section class="reviews-section section-wrap" id="reviews">
+      <div class="section-heading centered reveal">
+        <p class="eyebrow"><span>✦</span> <span data-i18n="reviewsEyebrow">PAROLE DEI NOSTRI OSPITI</span> <span>✦</span></p>
+        <h2 data-i18n="reviewsTitle">Теплі слова <em>наших гостей</em></h2>
+        <p data-i18n="reviewsSub">Найкраща оцінка для нас — бажання повертатися.</p>
+      </div>
+      <div class="reviews-grid">
+        <article class="review-card reveal"><div class="stars">★★★★★</div><p data-i18n="review1">«Дуже затишне місце! Паста неймовірна, а тірамісу — наче в маленькому кафе десь у Римі».</p><div class="review-author"><span class="avatar">М</span><span><strong>Марія К.</strong><small data-i18n="reviewVisit">Гостя ресторану</small></span></div></article>
+        <article class="review-card featured-review reveal"><div class="stars">★★★★★</div><p data-i18n="review2">«Атмосфера, уважний сервіс і піца з тонким хрустким тістом. Обов'язково завітаємо ще!»</p><div class="review-author"><span class="avatar">А</span><span><strong>Андрій Л.</strong><small data-i18n="reviewVisit">Гість ресторану</small></span></div></article>
+        <article class="review-card reveal"><div class="stars">★★★★★</div><p data-i18n="review3">«Чудове місце для вечері з друзями. Сподобалось, що є і класичні, і цікаві сезонні страви».</p><div class="review-author"><span class="avatar">О</span><span><strong>Олена П.</strong><small data-i18n="reviewVisit">Гостя ресторану</small></span></div></article>
+      </div>
+      <p class="demo-note" data-i18n="demoReviews">Відгуки на сайті демонстраційні.</p>
+    </section>
+
+    <section class="reservation-banner">
+      <div class="reservation-inner reveal"><p class="eyebrow light-eyebrow">A TAVOLA!</p><h2 data-i18n="bannerTitle">Ваше місце за<br><em>італійським столом</em> чекає.</h2><a class="button button-light" href="#menu" data-i18n="bannerButton">Обрати щось смачне <span>↗</span></a></div>
+    </section>
+
+    <section class="contacts-section section-wrap" id="contacts">
+      <div class="contact-info reveal">
+        <p class="eyebrow"><span>✦</span> <span data-i18n="contactEyebrow">CI TROVI QUI</span></p>
+        <h2 data-i18n="contactTitle">Знайдімося <em>за столом.</em></h2>
+        <p class="contact-intro" data-i18n="contactText">Завітайте на обід, затримайтеся на вечерю або замовте улюблені страви додому.</p>
+        <div class="contact-detail"><span class="detail-icon">⌖</span><div><small data-i18n="addressLabel">АДРЕСА</small><strong data-i18n="addressValue">м. Київ, вул. Верхній Вал, 24</strong></div></div>
+        <div class="contact-detail"><span class="detail-icon">☏</span><div><small data-i18n="phoneLabel">ТЕЛЕФОН</small><strong>+38 (044) 555-01-26</strong></div></div>
+        <div class="contact-detail"><span class="detail-icon">◷</span><div><small data-i18n="hoursLabel">ГРАФІК РОБОТИ</small><strong data-i18n="hoursValue">Щодня · 11:00–22:00</strong></div></div>
+        <a class="contact-email" href="mailto:ciao@bellatavola.example">ciao@bellatavola.example</a>
+        <p class="demo-note" data-i18n="demoContacts">Контактні дані та адреса умовні й наведені для демонстрації.</p>
+      </div>
+      <div class="map-wrap reveal"><iframe title="Карта району Поділ, Київ" src="https://www.google.com/maps?q=Verkhnii+Val+24,+Kyiv,+Ukraine&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><div class="map-label"><span>⌖</span><div><strong>BELLA TAVOLA</strong><small>KYIV · PODIL</small></div></div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <a class="brand footer-brand" href="#top"><span class="brand-mark">BT</span><span class="brand-copy"><strong>BELLA TAVOLA</strong><small>TRATTORIA ITALIANA</small></span></a>
+      <p data-i18n="footerText">Сідайте ближче. Найкращі історії починаються за столом.</p>
+      <a href="#top" class="back-top" aria-label="На початок">↑</a>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Єлизавета Волотовська. Усі права захищені.</span>
+      <span>Розроблено Єлизаветою Волотовською · <a href="mailto:y.volotovska_femp_18_24_b_d@knute.edu.ua">y.volotovska_femp_18_24_b_d@knute.edu.ua</a></span>
+    </div>
+  </footer>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Кошик" aria-hidden="true">
+    <div class="drawer-header"><div><p class="eyebrow">IL TUO ORDINE</p><h2 data-i18n="cartTitle">Ваш кошик</h2></div><button class="close-button" id="closeCart" aria-label="Закрити">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-empty" id="cartEmpty"><span>♧</span><p data-i18n="emptyCart">Ваш кошик поки порожній.</p><button class="text-link dark-link" id="continueShopping" data-i18n="continueShopping">Обрати страви ↗</button></div>
+    <div class="cart-summary" id="cartSummary"><div><span data-i18n="total">Разом</span><strong id="cartTotal">0 ₴</strong></div><button class="button button-primary full-button" id="checkoutButton" data-i18n="checkout">Перейти до оформлення <span>↗</span></button><small data-i18n="demoCheckout">Демонстраційне замовлення — без фактичного надсилання.</small></div>
+  </aside>
+
+  <div class="modal-backdrop" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <div class="checkout-modal">
+      <button class="close-button modal-close" id="closeCheckout" aria-label="Закрити">×</button>
+      <p class="eyebrow">GRAZIE!</p><h2 id="checkoutTitle" data-i18n="checkoutTitle">Оформлення замовлення</h2>
+      <p class="modal-intro" data-i18n="checkoutIntro">Залиште контакти — це демонстраційне оформлення, замовлення не буде надіслано.</p>
+      <form id="checkoutForm">
+        <label><span data-i18n="nameLabel">Ваше ім'я</span><input name="name" required autocomplete="name" placeholder="Ім'я" data-i18n-placeholder="namePlaceholder"></label>
+        <label><span data-i18n="telLabel">Номер телефону</span><input name="phone" type="tel" required autocomplete="tel" placeholder="+38 (0__) ___-__-__"></label>
+        <fieldset><legend data-i18n="deliveryLabel">Спосіб отримання</legend><label class="radio-label"><input type="radio" name="delivery" value="delivery" checked><span data-i18n="delivery">Доставка</span></label><label class="radio-label"><input type="radio" name="delivery" value="pickup"><span data-i18n="pickup">Самовивіз</span></label></fieldset>
+        <label id="addressField"><span data-i18n="addressInputLabel">Адреса доставки</span><input name="address" autocomplete="street-address" placeholder="Вулиця, будинок, квартира" data-i18n-placeholder="addressPlaceholder"></label>
+        <label><span data-i18n="commentLabel">Коментар до замовлення (необов'язково)</span><textarea name="comment" rows="2" placeholder="Побажання до замовлення..." data-i18n-placeholder="commentPlaceholder"></textarea></label>
+        <div class="form-total"><span data-i18n="orderTotal">Сума замовлення</span><strong id="modalTotal">0 ₴</strong></div>
+        <button class="button button-primary full-button" type="submit" data-i18n="confirmOrder">Підтвердити замовлення</button>
+      </form>
+      <div class="success-message" id="successMessage"><span>✓</span><h3 data-i18n="successTitle">Grazie mille!</h3><p data-i18n="successText">Дякуємо! Демонстраційне замовлення успішно оформлено на цій сторінці.</p><button class="button button-primary" id="finishOrder" data-i18n="close">Готово</button></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
