@@ -64,12 +64,37 @@ function updateCart(){
 function openCart(){ $("#cartDrawer").classList.add("open");$("#cartOverlay").classList.add("open");$("#cartDrawer").setAttribute("aria-hidden","false");document.body.style.overflow="hidden"}
 function closeCart(){ $("#cartDrawer").classList.remove("open");$("#cartOverlay").classList.remove("open");$("#cartDrawer").setAttribute("aria-hidden","true");document.body.style.overflow=""}
 function showToast(msg){const el=$("#toast");el.textContent=msg;el.classList.add("show");clearTimeout(showToast.timer);showToast.timer=setTimeout(()=>el.classList.remove("show"),1800)}
+// Зберігаємо початковий вміст один раз і поза DOM-атрибутами:
+// це не дає перекладу перезаписати український оригінал під час повторних перемикань.
+const originalI18n = new Map(
+  [...document.querySelectorAll("[data-i18n]")].map(el => [el, el.innerHTML])
+);
+const originalPlaceholders = new Map(
+  [...document.querySelectorAll("[data-i18n-placeholder]")].map(el => [el, el.placeholder])
+);
 function setLanguage(next){
- language=next;document.documentElement.lang=next;
- document.querySelectorAll("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(el.dataset.uk===undefined)el.dataset.uk=el.innerHTML;if(next==="uk")el.innerHTML=el.dataset.uk;else if(translations[next]?.[key])el.innerHTML=translations[next][key]});
- document.querySelectorAll("[data-i18n-placeholder]").forEach(el=>{const key=el.dataset.i18nPlaceholder;if(el.dataset.ukPh===undefined)el.dataset.ukPh=el.placeholder;if(next==="uk")el.placeholder=el.dataset.ukPh;else if(translations[next]?.[key])el.placeholder=translations[next][key]});
- $("#languageSwitch").textContent=next==="uk"?"EN":"UA";
- renderCategories();renderMenu();updateCart();
+  if(next !== "uk" && next !== "en") return;
+  language = next;
+  document.documentElement.lang = next;
+
+  originalI18n.forEach((original, el) => {
+    const key = el.dataset.i18n;
+    const translated = translations[next]?.[key];
+    el.innerHTML = next === "uk" ? original : (translated ?? original);
+  });
+
+  originalPlaceholders.forEach((original, el) => {
+    const key = el.dataset.i18nPlaceholder;
+    const translated = translations[next]?.[key];
+    el.placeholder = next === "uk" ? original : (translated ?? original);
+  });
+
+  const switchButton = $("#languageSwitch");
+  switchButton.textContent = next === "uk" ? "EN" : "UA";
+  switchButton.setAttribute("aria-label", next === "uk" ? "Switch language to English" : "Перемкнути мову на українську");
+  renderCategories();
+  renderMenu();
+  updateCart();
 }
 $("#languageSwitch").addEventListener("click",()=>setLanguage(language==="uk"?"en":"uk"));
 $("#menuSearch").addEventListener("input",renderMenu);
