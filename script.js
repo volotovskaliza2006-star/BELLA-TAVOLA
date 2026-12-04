@@ -66,8 +66,8 @@ function closeCart(){ $("#cartDrawer").classList.remove("open");$("#cartOverlay"
 function showToast(msg){const el=$("#toast");el.textContent=msg;el.classList.add("show");clearTimeout(showToast.timer);showToast.timer=setTimeout(()=>el.classList.remove("show"),1800)}
 function setLanguage(next){
  language=next;document.documentElement.lang=next;
- document.querySelectorAll("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(translations[next]?.[key])el.innerHTML=translations[next][key]});
- document.querySelectorAll("[data-i18n-placeholder]").forEach(el=>{const key=el.dataset.i18nPlaceholder;if(translations[next]?.[key])el.placeholder=translations[next][key]});
+ document.querySelectorAll("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(el.dataset.uk===undefined)el.dataset.uk=el.innerHTML;if(next==="uk")el.innerHTML=el.dataset.uk;else if(translations[next]?.[key])el.innerHTML=translations[next][key]});
+ document.querySelectorAll("[data-i18n-placeholder]").forEach(el=>{const key=el.dataset.i18nPlaceholder;if(el.dataset.ukPh===undefined)el.dataset.ukPh=el.placeholder;if(next==="uk")el.placeholder=el.dataset.ukPh;else if(translations[next]?.[key])el.placeholder=translations[next][key]});
  $("#languageSwitch").textContent=next==="uk"?"EN":"UA";
  renderCategories();renderMenu();updateCart();
 }
